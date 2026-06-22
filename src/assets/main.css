@@ -1,0 +1,27 @@
+:root {
+  --blog-bg: #f7f7f9;
+  --blog-accent: #4a90d9;
+}
+
+body {
+  background-color: var(--blog-bg);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.post-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.comment-item {
+  border-left: 3px solid var(--blog-accent);
+  padding-left: 0.75rem;
+}
